@@ -1,0 +1,760 @@
+.card-2 {
+    border: 2px solid #5d82d1;
+    border-radius: 25px;
+}
+.plr-50 {
+    padding-left: 50px;
+    padding-right: 50px;
+}
+.plr-50 h6 {
+    font-size: 16px;
+}
+.work-card-1 {
+    background-color: #034d82;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+}
+.work-card-2 {
+    background-color: #efa434;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+.nav-link {
+    font-size: 14px;
+    font-weight: 600 !important;
+    text-transform: uppercase;
+}
+.nav-link span {
+    font-size: 13px;
+    font-weight: 500 !important;
+}
+.tabs.tabs-vertical .nav-tabs .nav-link {
+    border-radius: 0;
+    border-bottom: 0;
+    border-right: 2px solid #034d82;
+    /*background-color: #034D82; */
+    color: #fff;
+}
+.tabs.tabs-vertical .nav-tabs .nav-link.active {
+    border-radius: 0;
+    border-bottom: 0;
+    border-right: 2px solid #f2f2f2;
+    background-color: #fff;
+    color: #034d82;
+}
+/*.nav-link {
+    font-size: 19px; 
+    font-weight: 600 !important; 
+    text-align: center;
+} 
+.tabs.tabs-clean .nav-tabs .nav-link.active {
+    border: 2px solid #034D82;
+    border-bottom-left-radius: 5px;
+    border-bottom-right-radius: 5px; 
+    background-color: #034D82; 
+    color: #fff;
+} 
+.tabs .nav-tabs {
+    border-bottom: 1px solid #034D82 !important;
+}*/
+.post-item-description p {
+    font-size: 16px;
+}
+.widget {
+    margin-bottom: 0px !important;
+    position: relative;
+}
+.ac-title {
+    font-size: 19px !important;
+}
+.btn-newww {
+    background-color: #034d82 !important;
+    border: 1px solid #034d82 !important;
+}
+
+.btn-newww1 {
+    background-color: #0fcbf0 !important;
+    border: 1px solid #0fcbf0 !important;
+}
+.btn-newww2 {
+    background-color: #ffab25 !important;
+    border: 1px solid #ffab25 !important;
+}
+.btn-newww3 {
+    background-color: #29a71a !important;
+    border: 1px solid #29a71a !important;
+}
+.mar-50 {
+    margin-top: -50px;
+}
+.bg-procedures-card1 {
+    background-color: #034d82;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 500 !important;
+    padding: 6px 9px 6px 9px;
+    /*white-space: nowrap; */
+    /*line-height: 2.3; */
+    color: #fff;
+}
+.stat-band {
+    height: 2.5em;
+    width: 3.5em;
+    position: absolute;
+    right: 0;
+    margin-right: 0.63em;
+}
+.stat-card {
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #5d5fef;
+}
+
+.card-body {
+    padding: 1.8rem 2rem;
+}
+.bg-color-purple {
+    background-color: #034c80 !important;
+}
+
+.icons-inner-card {
+    width: 80px;
+    background-color: #034d82;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+/* From Uiverse.io by aadium */
+.flip-card {
+    background-color: transparent;
+    width: 100%;
+    height: 250px;
+    perspective: 1000px;
+}
+
+.flip-card-inner {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    text-align: center;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+    display: flex; /* Use flex to center the contents */
+    justify-content: center; /* Horizontally center */
+    align-items: center; /* Vertically center */
+}
+
+.flip-card-front,
+.flip-card-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    border-radius: 2em;
+    backface-visibility: hidden;
+    display: flex; /* Use flex to center the contents */
+    justify-content: center; /* Horizontally center */
+    align-items: center; /* Vertically center */
+}
+
+.flip-card-front {
+    background-color: #fff;
+    border: 2px solid #034d82;
+}
+
+.profile-image {
+    background-color: transparent;
+    border: none;
+    border-radius: 5em;
+    text-align: center !important;
+}
+
+.profile-image img {
+    text-align: center !important;
+    max-width: 100%; /* Ensure the image takes up available space */
+    
+    width: 30%;
+}
+
+.name {
+    margin-top: 10px!important;
+    font-size: 20px!important;
+    color: #034d82;
+    font-weight: 600;
+}
+
+/*.flip-card-back {
+    background-color: #f2f5f9;
+    border: 2px solid #034d82;
+    transform: rotateY(180deg);
+    padding: 20px; /* Ensure there is padding inside */
+}*/
+
+.description {
+    font-size: 16px;
+    letter-spacing: 1px;
+    color: #111111;
+    text-align: center; /* Center the text */
+}
+
+.flip-card:hover .flip-card-inner {
+    /*transform: rotateY(180deg);*/
+}
+
+.card-features {
+    background-color: #f2f5f9;
+    border-radius: 10px;
+    padding: 0px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+    text-align: center;
+}
+
+.card-features:hover {
+    transform: translateY(-5px);
+}
+
+.card-features-body {
+    padding: 10px;
+}
+
+.card-features-body h3 {
+    font-size: 19px;
+}
+
+.icon-container {
+    background-color: #034d82;
+    border-radius: 50%;
+    padding: 10px;
+    margin-top: -100px;
+    margin-bottom: 20px;
+    display: inline-block;
+}
+
+.icon-container img {
+    width: 60px;
+    height: 60px;
+}
+
+.tbl-heading th {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+@media only screen and (min-width: 1px) and (max-width: 650px) {
+    .plr-50 {
+        padding-left: 0px;
+        padding-right: 0px;
+    }
+    .mar-50 {
+        margin-top: 0px;
+    }
+}
+
+.edu_cat_2.cat-1 {
+    background: f2f5f9;
+}
+
+.edu_cat_2 {
+    width: 100%;
+    margin-bottom: 25px;
+    border-radius: 0.4rem;
+    background: #f2f5f9;
+    padding: 1rem 0.6rem;
+    /*display: flex;*/
+    align-items: center;
+    cursor: pointer;
+    transition: all ease 0.4s;
+}
+.edu_cat_2:hover,
+.edu_cat_2:focus {
+    box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.075);
+    -webkit-box-shadow: 0px 0px 20px rgba(0, 0, 0, 0.075);
+}
+
+.edu_cat_icons {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.edu_cat_icons img {
+    max-width: 80px;
+}
+
+.img-fluid {
+    height: auto;
+}
+
+.edu_cat_data {
+    padding-left: 15px;
+}
+.edu_cat_data h4 {
+    font-size: 17px;
+    margin-bottom: 4px;
+}
+
+.edu_cat_2.cat-1 h4 > a {
+    color: #00adb6;
+}
+
+/* The actual timeline (the vertical ruler) */
+.timelineee {
+    position: relative;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* The actual timeline (the vertical ruler) */
+.timelineee::after {
+    content: "";
+    position: absolute;
+    width: 6px;
+    background-color: #034d82;
+    top: 0;
+    bottom: 0;
+    left: 50%;
+    margin-left: -3px;
+}
+
+/* Container around content */
+.containerrr {
+    padding: 10px 40px;
+    position: relative;
+    background-color: inherit;
+    width: 50%;
+}
+
+/* The circles on the timeline */
+.containerrr::after {
+    content: "";
+    position: absolute;
+    width: 25px;
+    height: 25px;
+    right: -17px;
+    background-color: black;
+    border: 4px solid #111111;
+    top: 15px;
+    border-radius: 50%;
+    z-index: 1;
+}
+
+/* Place the container to the left */
+.leftt {
+    left: 0;
+}
+
+/* Place the container to the right */
+.rightt {
+    left: 50%;
+}
+
+/* Add arrows to the left container (pointing right) */
+.leftt::before {
+    content: " ";
+    height: 0;
+    position: absolute;
+    top: 22px;
+    width: 0;
+    z-index: 1;
+    right: 30px;
+    border: medium solid #034d82;
+    border-width: 10px 0 10px 10px;
+    border-color: transparent transparent transparent #034d82;
+}
+
+/* Add arrows to the right container (pointing left) */
+.rightt::before {
+    content: " ";
+    height: 0;
+    position: absolute;
+    top: 22px;
+    width: 0;
+    z-index: 1;
+    left: 30px;
+    border: medium solid #034d82;
+    border-width: 10px 10px 10px 0;
+    border-color: transparent #034d82 transparent transparent;
+}
+
+/* Fix the circle for containers on the right side */
+.rightt::after {
+    left: -16px;
+}
+
+/* The actual content */
+.contenttt {
+    padding: 20px 30px;
+    background-color: #034d82;
+    position: relative;
+    border-radius: 6px;
+}
+
+/* Media queries - Responsive timeline on screens less than 600px wide */
+@media screen and (max-width: 600px) {
+    /* Place the timelime to the left */
+    .timelineee::after {
+        left: 31px;
+    }
+
+    /* Full-width containers */
+    .containerrr {
+        width: 100%;
+        padding-left: 70px;
+        padding-right: 25px;
+    }
+
+    /* Make sure that all arrows are pointing leftwards */
+    .containerrr::before {
+        left: 60px;
+        border: medium solid #034d82;
+        border-width: 10px 10px 10px 0;
+        border-color: transparent #034d82 transparent transparent;
+    }
+
+    /* Make sure all circles are at the same spot */
+    .leftt::after,
+    .rightt::after {
+        left: 15px;
+    }
+
+    /* Make all right containers behave like the left ones */
+    .rightt {
+        left: 0%;
+    }
+}
+
+.fa-cookie-bite::before {
+    content: "\2714"!important;
+}
+.text-uppercase {
+    text-transform: uppercase !important;
+    color: #fff;
+    font-weight: bold;
+    font-size: 13px;
+    margin-left: 10px!important;
+}
+#infographic .circle {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    border: 7px double;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px;
+    position: absolute;
+    left: 40%;
+    margin: 60px 0;
+}
+#infographic article header i {
+  display: flex;
+  font-size: 25px;
+  border-radius: 50%;
+  background-clip: padding-box;
+  padding: 12px;
+  transition: transform 0.4s;
+  color: #fff;
+  border: 16px solid var(--bs-dark);
+  margin: -16px 0 -16px -20px;
+  width: 50px;
+  height: 50px;
+  justify-content: center;
+  text-align: center;
+}
+.flex-column {
+    -ms-flex-direction: column !important;
+    flex-direction: column !important;
+    margin-right: 121px;
+}
+#infographic {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding-top: 20px;
+}
+
+.circle {
+    text-align: center;
+    padding: 20px;
+    border-radius: 50%;
+    border: 5px solid #dc3545;
+}
+
+.circle h4 {
+    margin: 0;
+}
+
+/* Flexbox for left and right content */
+.d-flex.justify-content-between.w-100 {
+    width: 100%;
+}
+
+.text-end,
+.text-start {
+    width: 100%;
+}
+
+article {
+    margin-bottom: 20px;
+}
+#infographic section:nth-child(odd) .circle {
+    transform: translateX(-100%);
+}
+
+#infographic article {
+    max-width: 410px;
+    margin-bottom: 20px;
+    cursor: pointer;
+    left: 50%;
+    position: relative;
+}
+#infographic article header {
+    border-top-right-radius: 30px;
+    border-bottom-right-radius: 30px;
+}
+
+#infographic article:hover header i {
+    transform: scale(1.2);
+}
+#infographic article.active header i {
+    transform: none;
+}
+
+#infographic article .body {
+    background: var(--bgColor);
+    padding: 0 20px;
+    border-bottom-right-radius: 30px;
+    border-bottom-left-radius: 30px;
+    max-height: 0;
+    transition: max-height 0.5s, padding 0.5s;
+    overflow: hidden;
+}
+#infographic article .body .btn {
+    padding: 3px 10px;
+    text-transform: uppercase;
+}
+#infographic :nth-child(even) article {
+    text-align: right;
+    transform: translateX(-100%);
+}
+#infographic :nth-child(even) article header {
+    flex-flow: row-reverse;
+    border-top-left-radius: 30px;
+    border-bottom-left-radius: 30px;
+}
+#infographic :nth-child(even) article header i {
+    margin: -16px -20px -16px 0;
+}
+
+#infographic section:nth-child(odd) article.active header {
+    border-bottom-right-radius: 0;
+}
+#infographic section:nth-child(even) article.active header {
+    border-bottom-left-radius: 0;
+}
+
+#infographic article.active .body {
+    padding: 20px;
+    max-height: 300px;
+    border: 1px solid;
+}
+
+#infographic article[data-step="1"] {
+    margin-left: 6px;
+}
+#infographic article[data-step="2"] {
+    margin-left: 54px;
+}
+#infographic article[data-step="3"] {
+    margin-left: 71px;
+}
+#infographic article[data-step="4"] {
+    margin-left: 61px;
+}
+#infographic article[data-step="5"] {
+    margin-left: 22px;
+}
+#infographic article[data-step="6"] {
+    margin-left: -5px;
+}
+#infographic article[data-step="7"] {
+    margin-left: -54px;
+}
+#infographic article[data-step="8"] {
+    margin-left: -70px;
+}
+#infographic article[data-step="9"] {
+    margin-left: -60px;
+}
+#infographic article[data-step="10"] {
+    margin-left: -21px;
+}
+#infographic article[data-step="11"] {
+    margin-left: 7px;
+}
+#infographic article[data-step="12"] {
+    margin-left: 55px;
+}
+#infographic article[data-step="13"] {
+    margin-left: 73px;
+}
+#infographic article[data-step="14"] {
+    margin-left: 62px;
+}
+#infographic article[data-step="15"] {
+    margin-left: 23px;
+}
+#infographic article[data-step="16"] {
+    margin-left: -102px;
+}
+.fa-star {
+    color: #ffc400 !important;
+}
+.blockquote {
+    border-left: 3px solid #034d82;
+    font-size: 20px;
+    padding: 10px 20px;
+    margin: 0 0 20px;
+    margin-bottom: 20px;
+}
+.card .card-header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #ececec;
+    font-weight: 600;
+    padding: 1.8rem 2rem;
+    font-size: 17px!important;
+}
+
+.card-1 {
+    border-radius: 10px !important;
+    padding: 15px 20px 10px;
+    box-shadow: 1px 1px 35px rgba(145, 158, 190, 0.16);
+    cursor: default;
+    position: relative;
+    transition: all 0.25s;
+    width: 360px;
+    height: 13rem;
+}
+
+.bg-inner-cardd1 {
+    color: #fff !important;
+    font-weight: 500 !important;
+    background-color: #034d82;
+    padding: 6px 9px 6px 9px;
+    border-radius: 10px;
+    white-space: nowrap;
+    padding: 6px 10px;
+    line-height: 2.3;
+}
+
+.bg-inner-cardd1 a {
+    color: #fff !important;
+    font-size: 16px;
+}
+
+.bg-inner-cardd1 a:hover {
+    color: #efa434 !important;
+}
+.modal-dialog {
+    max-width: 900px;
+    margin: 1.75rem auto;
+}
+/*seek css*/
+.bg-procedures-card1 {
+    background-color: #034d82;
+    padding: 10px;
+    border-radius: 5px;
+    margin: 10px 0;
+}
+.stat-band {
+    height: 2.5em;
+    width: 3.5em;
+    position: absolute;
+    right: 0;
+    margin-right: 0.63em;
+}
+.stat-card {
+    background-color: #fff;
+    border-radius: 0 0 5px 5px;
+}
+.flickity-page-dots {
+  position: absolute;
+  width: 100%;
+  bottom: 9px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  text-align: center;
+  line-height: 1;
+  z-index: 3;
+  height: 10px;
+}
+@media only screen and (min-width: 1px) and (max-width: 900px) {
+                .page-menu {
+               
+                background-color: white !important; 
+                padding: 10px 0 !important;
+                border-top: 1px solid #ececec !important;
+                height: auto !important;
+                line-height: 48px !important;
+                }
+                
+
+                
+            }
+
+.c_rotate{
+                 transition: transform 0.3s ease
+            }
+            .c_rotate:hover{
+                transform: rotate(0deg);
+            }
+            .misba_title{
+                width: 100%!important;
+                padding-bottom: 10px!important;
+                line-height: 30px!important;
+                font-weight: bold!important;
+
+            }
+            .misa_desc{
+                width: 200px!important; 
+                line-height: 30px!important
+            }
+            .card_feature {
+                 box-shadow: 0 4px 8px #2236494d; 
+            }
+            .card_bard{
+                background-color: #3A6D8C!important; 
+                color: #fff!important; 
+            }
+             .page-menu nav {
+                border-radius: 4px 0px 4px 4px;
+                border: 1px solid #ececec;
+                -webkit-box-shadow: 0 33px 32px rgba(0, 0, 0, 0.1);
+                box-shadow: 0 33px 32px rgba(0, 0, 0, 0.1);
+                text-align: left;
+                display: none;
+                position: absolute;
+                float: right;
+                width: 190px;
+                top: 40px;
+                height: auto !important;
+                z-index: 11;
+                line-height: 31px;
+                right: 8px!important;
+              }
+
+              .s_fonk{
+                font-size: 14px!important;
+              }
+              .sa_trick{
+                font-size: 15px!important;
+              }

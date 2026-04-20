@@ -1,0 +1,124 @@
+/* Common styles for images and badge */
+.image-left,
+.image-right-top,
+.image-right-bottom {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.image-left {
+    width: 270px;
+    height: 465px;
+    margin-top: 14%;
+}
+
+.image-right-top,
+.image-right-bottom {
+    width: 270px;
+}
+
+.image-right-top {
+    height: 248px;
+}
+
+.image-right-bottom {
+    height: 406px;
+}
+
+.image-left img,
+.image-right-top img,
+.image-right-bottom img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+.experience-badge {
+    background-color: #292e36;
+    border-radius: 10px;
+    padding: 20px 25px;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-60%, -50%);
+    z-index: 2;
+}
+
+/* Media Queries for Responsiveness */
+
+/* For medium screens (tablets) */
+@media (max-width: 768px) {
+
+    .image-left,
+    .image-right-top,
+    .image-right-bottom {
+        width: 100%;
+        height: auto;
+    }
+
+    /* Adjust the badge position for smaller screens */
+    .experience-badge {
+        top: 40%;
+        left: 50%;
+        transform: translateX(-50%);
+        padding: 15px 20px;
+    }
+
+    .image-right-top {
+        height: 200px;
+    }
+
+    .image-right-bottom {
+        height: 300px;
+    }
+}
+
+/* For small screens (mobile phones) */
+@media (max-width: 576px) {
+    .image-left {
+        height: 300px;
+    }
+
+    .image-right-top,
+    .image-right-bottom {
+        height: 200px;
+    }
+
+    .experience-badge {
+        top: 35%;
+        left: 50%;
+        transform: translateX(-50%);
+        padding: 10px 15px;
+    }
+}
+
+.h2_glyes {
+    font-size: 3rem;
+    font-weight: 600;
+    color: #292e36;
+    line-height: 62px;
+    text-align: left;
+    text-transform: capitalize;
+    word-spacing: 0;
+}
+
+.tag_badge {
+    font-size: 1rem;
+    font-weight: 500;
+    line-height: 20px;
+    color: #44a12a;
+}
+
+.h3_glyes {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #292e36;
+    line-height: 30px;
+    text-align: left;
+    text-transform: capitalize;
+    word-spacing: 0;
+}
+.slide_test_height{
+    height: 359px;
+}
